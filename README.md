@@ -10,9 +10,11 @@ Meeting notes you can act on. Record or paste a meeting, then review decisions, 
 
 | | |
 |---|---|
-| ![Home](assets/previews/preview-1.png) | ![Timeline](assets/previews/preview-2.png) |
-| ![Decisions and tasks](assets/previews/preview-3.png) | ![Ask a question](assets/previews/preview-4.png) |
-| ![Record](assets/previews/preview-5.png) | ![Memory](assets/previews/preview-6.png) |
+| ![Home](assets/previews/preview-1.png) | ![Web layout](assets/previews/preview-2.png) |
+| ![Live transcript](assets/previews/preview-3.png) | ![Decisions and tasks](assets/previews/preview-4.png) |
+| ![Ask a question](assets/previews/preview-5.png) | ![Memory](assets/previews/preview-6.png) |
+
+Screens show the web build with sample data; the live transcript was captured with a simulated speech recogniser.
 
 ## What it does
 
